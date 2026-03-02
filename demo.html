@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Corporate Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #0f172a;
+    --accent: #1e3a8a;
+    --light: #f8fafc;
+    --muted: #64748b;
+    --card-bg: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--light);
+    color: var(--primary);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+section {
+    padding: 90px 0;
+}
+
+/* Header */
+header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(rgba(15,23,42,0.75), rgba(15,23,42,0.75)),
+    url('https://images.unsplash.com/photo-1497366216548-37526070297c') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 150px 0;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 40px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #162d6b;
+}
+
+/* About */
+.about {
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto 0;
+    color: var(--muted);
+}
+
+/* Services */
+.services {
+    background: #f1f5f9;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    margin-top: 50px;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Stats */
+.stats {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.stat h3 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    opacity: 0.8;
+}
+
+/* Footer */
+footer {
+    background: #0b1220;
+    color: #cbd5e1;
+    padding: 60px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    nav ul {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">CORPORATE GROUP</div>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>Modern Institutional Excellence</h1>
+<p>
+Delivering structured, governance-driven solutions with a focus on long-term
+value creation and operational integrity.
+</p>
+<a href="#" class="btn">Explore More</a>
+</div>
+</section>
+
+<section class="about">
+<div class="container">
+<h2>About Our Organization</h2>
+<p>
+We operate with a structured institutional framework focused on transparency,
+accountability, and sustainable growth. Our approach blends strategy,
+governance, and execution excellence.
+</p>
+</div>
+</section>
+
+<section class="services">
+<div class="container">
+<h2 style="text-align:center;">Core Services</h2>
+
+<div class="services-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="">
+<div class="card-content">
+<h3>Strategic Advisory</h3>
+<p>Data-driven strategic planning aligned with long-term institutional objectives.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="">
+<div class="card-content">
+<h3>Financial Governance</h3>
+<p>Transparent financial systems built on compliance and accountability.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="">
+<div class="card-content">
+<h3>Operational Excellence</h3>
+<p>Structured operational frameworks ensuring efficiency and measurable performance.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="stats">
+<div class="container">
+<div class="stats-grid">
+<div class="stat">
+<h3>25+</h3>
+<p>Years Experience</p>
+</div>
+<div class="stat">
+<h3>480+</h3>
+<p>Projects Delivered</p>
+</div>
+<div class="stat">
+<h3>99%</h3>
+<p>Client Retention</p>
+</div>
+<div class="stat">
+<h3>35+</h3>
+<p>Global Partners</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>© 2026 Corporate Group. All Rights Reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>
